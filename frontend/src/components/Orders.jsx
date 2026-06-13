@@ -54,7 +54,7 @@ const Orders = () => {
                         <tr key={order._id} className="hover:bg-sky-50">
                         <td className="p-3 border">{index + 1}</td>
                         <td className="p-3 border">{order.product?.name || '-'}</td>
-                        <td className="p-3 border">{order.product?.categoryId?.categoryName || '-'}</td>
+                        <td className="p-3 border">{order.product?.categoryId?.categoryName || order.product?.categoryId?.name || '-'}</td>
                         <td className="p-3 border">{order.quantity}</td>
                         <td className="p-3 border">{order.product?.price ?? '-'}</td>
                         <td className="p-3 border">{order.totalPrice}</td>
@@ -64,7 +64,7 @@ const Orders = () => {
                     ) : (
                       <tr>
                         <td colSpan="7" className="p-3 border text-center text-gray-500">
-                          No products found
+                          No orders found
                         </td>
                       </tr>
                     )}

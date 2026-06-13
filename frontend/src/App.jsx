@@ -14,6 +14,7 @@ import CustomerProducts from "./components/CustomerProducts";
 import Orders from "./components/Orders";
 import Reports from "./components/Reports";
 import Profile from "./components/Profile";
+import Summary from "./components/Summary";
 
 
 function App() {
@@ -33,7 +34,7 @@ function App() {
         >
       <Route
         index 
-        element={<h1>Summary of dashboard</h1>} 
+        element={<Summary/>} 
       />
 
        <Route
@@ -53,7 +54,7 @@ function App() {
 
       <Route
         path="orders"
-        element={<h1>Orders</h1>} 
+        element={<Orders />} 
       />
 
       <Route
@@ -66,10 +67,7 @@ function App() {
         element={<Reports />} 
       />
 
-      <Route
-        path="profile"
-        element={<h1>Profile</h1>} 
-      />
+      <Route path="profile" element={<Profile />}></Route>
 
       <Route
         path="logout"
